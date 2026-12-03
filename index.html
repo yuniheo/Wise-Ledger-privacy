@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>슬기로운 가계부 개인정보 처리방침</title>
+<meta name="description" content="슬기로운 가계부 앱의 개인정보 처리방침">
+<style>
+  :root {
+    --bg: #f5f4f0;
+    --card: #ffffff;
+    --ink: #1c1c1a;
+    --muted: #6b6b66;
+    --line: #e4e2dc;
+    --accent: #2b59c3;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #141413;
+      --card: #1e1e1c;
+      --ink: #ecebe6;
+      --muted: #a3a29c;
+      --line: #33322f;
+      --accent: #7c9cf0;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font-family: -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Pretendard", "Noto Sans KR", sans-serif;
+    line-height: 1.7;
+    word-break: keep-all;
+    -webkit-text-size-adjust: 100%;
+  }
+  main { max-width: 760px; margin: 0 auto; padding: 40px 16px 64px; }
+  header { margin-bottom: 28px; }
+  .app { color: var(--accent); font-weight: 600; font-size: 15px; margin: 0 0 6px; }
+  h1 { font-size: 28px; line-height: 1.3; margin: 0 0 10px; }
+  .date { color: var(--muted); font-size: 14px; margin: 0; }
+  section {
+    background: var(--card);
+    border: 1px solid var(--line);
+    border-radius: 16px;
+    padding: 20px 20px 8px;
+    margin-bottom: 14px;
+  }
+  h2 { font-size: 18px; margin: 0 0 10px; }
+  p, li { font-size: 15.5px; }
+  p { margin: 0 0 12px; }
+  ul { margin: 0 0 12px; padding-left: 20px; }
+  li { margin-bottom: 6px; }
+  .table-wrap { overflow-x: auto; margin: 0 0 12px; }
+  table { width: 100%; border-collapse: collapse; font-size: 14.5px; }
+  th, td { text-align: left; vertical-align: top; padding: 9px 10px; border-bottom: 1px solid var(--line); }
+  th { color: var(--muted); font-weight: 600; font-size: 13px; }
+  tr:last-child td { border-bottom: none; }
+  a { color: var(--accent); }
+  /* 좁은 화면: 표의 한 줄을 작은 카드처럼 위아래로 보여준다 */
+  @media (max-width: 560px) {
+    thead { display: none; }
+    table, tbody, tr, td { display: block; width: 100%; }
+    tr { padding: 10px 0; border-bottom: 1px solid var(--line); }
+    tr:last-child { border-bottom: none; }
+    td { border: none; padding: 2px 0; }
+    td::before { content: attr(data-label); display: block; color: var(--muted); font-size: 12.5px; font-weight: 600; }
+    td:first-child { font-weight: 600; }
+    td:first-child::before { display: none; }
+  }
+  footer { color: var(--muted); font-size: 13px; text-align: center; margin-top: 28px; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <p class="app">슬기로운 가계부</p>
+    <h1>개인정보 처리방침</h1>
+    <!-- 시행일을 정하면 아래 날짜를 바꾼다 -->
+    <p class="date">시행일: 2026년 12월 3일</p>
+  </header>
+
+  <section>
+    <p>슬기로운 가계부(이하 "앱")는 이용자의 가계부 기록을 개발자의 서버로 보내지 않습니다. 이 방침은 앱이 어떤 정보를 어디에 저장하고, 누구와 공유하는지 설명합니다.</p>
+  </section>
+
+  <section>
+    <h2>1. 앱이 다루는 정보</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>정보</th><th>예시</th><th>저장 위치</th></tr></thead>
+        <tbody>
+          <tr><td data-label="정보">가계부 기록</td><td data-label="예시">지출·수입 금액, 날짜, 메모, 카테고리, 결제 수단, 카드 이름, 할부, 만족도, 고정 지출·수입, 자산·부채, 정산 기록</td><td data-label="저장 위치">이용자의 기기와 이용자 본인의 iCloud</td></tr>
+          <tr><td data-label="정보">영수증 사진</td><td data-label="예시">이용자가 직접 찍거나 고른 사진</td><td data-label="저장 위치">이용자의 기기와 이용자 본인의 iCloud</td></tr>
+          <tr><td data-label="정보">가계부 구성원 이름</td><td data-label="예시">공유 가계부에서 다른 구성원에게 보일 이름</td><td data-label="저장 위치">이용자의 기기와 iCloud</td></tr>
+          <tr><td data-label="정보">앱 설정</td><td data-label="예시">화면 모드, 글자 크기, 알림·잠금 설정</td><td data-label="저장 위치">이용자의 기기</td></tr>
+          <tr><td data-label="정보">최근 삭제한 항목</td><td data-label="예시">지운 기록의 사본 (30일 보관)</td><td data-label="저장 위치">이용자의 기기에만</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p>앱은 이름, 전화번호, 이메일, 위치, 연락처, 광고 식별자를 수집하지 않습니다.</p>
+  </section>
+
+  <section>
+    <h2>2. 정보의 저장과 동기화</h2>
+    <ul>
+      <li>기록은 Apple의 iCloud(CloudKit)를 통해 <strong>이용자 본인의 iCloud 계정</strong>에 저장되고, 같은 Apple 계정으로 로그인한 이용자의 다른 기기와 동기화됩니다.</li>
+      <li>개발자는 이용자의 iCloud에 저장된 기록을 볼 수 없습니다. iCloud 데이터의 보관과 보호는 Apple의 개인정보 처리방침을 따릅니다.</li>
+      <li>앱은 개발자가 운영하는 서버를 사용하지 않습니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>3. 공유 가계부</h2>
+    <ul>
+      <li>이용자가 공유 가계부에 다른 사람을 초대하면, 그 가계부의 기록(구성원 이름, 지출·수입, 정산, 카드, 자산, 영수증 사진)은 <strong>초대를 수락한 사람과 공유</strong>됩니다.</li>
+      <li>공유는 Apple iCloud 공유 기능으로 이루어지며, 초대한 사람이 공유를 끝내거나 가계부를 삭제하면 다른 구성원에게서도 사라집니다.</li>
+      <li>개인 가계부("내 가계부")의 기록은 다른 사람에게 공유되지 않습니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>4. 알림</h2>
+    <ul>
+      <li>공유 가계부에 변경이 생기면 iCloud가 이용자의 기기로 알림을 보냅니다. 알림 문구(누가, 무엇을, 얼마)는 이용자의 기기 안에서 iCloud 기록을 읽어 만들며, 외부로 보내지 않습니다.</li>
+      <li>알림은 앱의 설정 &gt; 알림과 잠금에서 끌 수 있습니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>5. 기기 권한</h2>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>권한</th><th>사용 목적</th></tr></thead>
+        <tbody>
+          <tr><td data-label="권한">카메라</td><td data-label="사용 목적">지출에 영수증 사진을 붙일 때</td></tr>
+          <tr><td data-label="권한">사진</td><td data-label="사용 목적">영수증 사진을 고를 때 (이용자가 고른 사진만 앱에 전달됩니다)</td></tr>
+          <tr><td data-label="권한">Face ID / Touch ID</td><td data-label="사용 목적">앱 잠금을 켰을 때 잠금을 풀기 위해 (생체 정보는 앱에 전달되지 않습니다)</td></tr>
+          <tr><td data-label="권한">알림</td><td data-label="사용 목적">기록 알림, 카드 결제일 알림, 공유 가계부 변경·정산 요청 알림</td></tr>
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <section>
+    <h2>6. 백업과 내보내기</h2>
+    <p>이용자가 앱의 설정 &gt; 백업과 내보내기에서 직접 만든 백업 파일(JSON)과 CSV 파일은 이용자가 고른 곳(파일 앱, 메일 등)에만 저장·전송됩니다.</p>
+  </section>
+
+  <section>
+    <h2>7. 정보의 삭제</h2>
+    <ul>
+      <li>앱에서 기록을 지우면 기기와 iCloud에서 함께 지워집니다. 지운 기록의 사본은 그 기기에만 30일 동안 남고(최근 삭제한 항목), 그 뒤 자동으로 지워집니다.</li>
+      <li>앱을 지우면 기기에 저장된 정보가 지워집니다. iCloud에 저장된 기록은 iPhone 설정 &gt; [이름] &gt; iCloud &gt; 저장 공간 관리에서 지울 수 있습니다.</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>8. 광고와 추적</h2>
+    <p>앱은 광고를 보여주지 않고, 이용자를 추적하지 않으며, 분석 도구를 사용하지 않습니다.</p>
+  </section>
+
+  <section>
+    <h2>9. 아동</h2>
+    <p>앱은 만 14세 미만 아동의 개인정보를 별도로 수집하지 않습니다.</p>
+  </section>
+
+  <section>
+    <h2>10. 문의</h2>
+    <p>개인정보와 관련한 문의: <a href="mailto:yuniheo@gmail.com">yuniheo@gmail.com</a></p>
+    <p>이 방침이 바뀌면 앱 업데이트 또는 이 페이지를 통해 알립니다.</p>
+  </section>
+
+  <footer>© 슬기로운 가계부</footer>
+</main>
+</body>
+</html>
